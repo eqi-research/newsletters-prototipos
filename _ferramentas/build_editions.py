@@ -195,6 +195,9 @@ def render(ed, n, prev_ed, next_ed):
     process_images(soup, n)
     body = normalize(soup, ed)
     content = str(body)
+    for a, b in ed.get("fixes", []):
+        assert content.count(a) == 1, (n, a)
+        content = content.replace(a, b)
     badge = f"Edição #{n}"
     meta = f'<span style="font-size: 14px; color: #585858">{ed["date"]}</span>' if ed.get("date") else ""
     nav_prev = (f'<a href="edicao-{prev_ed}.html" style="text-decoration: none; padding: 8px 0; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #585858">← Edição anterior</span><span style="font-size: 16px; font-weight: 500">{EDS[prev_ed]["title"]}</span></a>' if prev_ed else "<span></span>")

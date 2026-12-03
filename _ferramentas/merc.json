@@ -1,12 +1,86 @@
-{"site":"/home/claude/newsletters-prototipos","brand":"euqueroinvestir","brand_name":"EuQueroInvestir","src":"(pasta com 01.html..08.html gerados pelo pandoc)",
-"colors":{"primary":"#004031","soft":"#F2F5F4","accent":"#00C796"},
-"editions":{
-"01":{"skip":3,"title":"Petrobras seca dividendos e o mercado chora","sub":"O pagamento frustrou as estimativas, e o próximo plano de negócios pode mudar as contas dos analistas","date":"Quinta-feira, 12 de novembro de 2026"},
-"02":{"skip":3,"title":"Por que o dólar bateu R$ 5,77?","sub":"Entenda o que aconteceu com a moeda americana","drop":["Botão:"]},
-"03":{"skip":3,"title":"Huang voltou e a Nvidia ligou o turbo","sub":"Nvidia disparou mais de 30% com o retorno do CEO"},
-"04":{"skip":3,"title":"O cobertor curto da Petrobras","sub":"Mais investimentos, menos dividendos? Eis o dilema."},
-"05":{"skip":3,"title":"Trump pode abater a Embraer em pleno voo","sub":"As ações da fabricante chegaram a cair 9,6% após a proposta americana de taxar aeronaves brasileiras"},
-"06":{"skip":3,"title":"Brasília dá o sinal que o mercado buscava","sub":"Chegada do executivo à Fazenda pode colocar a economia em outro ritmo"},
-"07":{"skip":2,"title":"O Natal de 2026 está ameaçado...","sub":"Fraco desempenho da Black Friday deixa uma interrogação sobre as compras de Natal"},
-"08":{"skip":3,"title":"Trabuco: o historiador que pensavam ser filósofo","sub":"O primeiro discurso do futuro ministro da Fazenda, a polêmica do diploma e a reação do mercado","drop":["ASSUNTO II"]}
-}}
+{
+ "site": "/home/claude/newsletters-prototipos",
+ "brand": "euqueroinvestir",
+ "brand_name": "EuQueroInvestir",
+ "src": "(pasta com 01.html..08.html gerados pelo pandoc)",
+ "colors": {
+  "primary": "#004031",
+  "soft": "#F2F5F4",
+  "accent": "#00C796"
+ },
+ "editions": {
+  "01": {
+   "skip": 3,
+   "title": "Petrobras seca dividendos e o mercado chora",
+   "sub": "O pagamento frustrou as estimativas, e o próximo plano de negócios pode mudar as contas dos analistas",
+   "date": "Quinta-feira, 12 de novembro de 2026",
+   "fixes": [
+    [
+     "Além desta discussão sobre a Petrobras, Antes disso, temos",
+     "Mas, antes de chegarmos à Petrobras, temos"
+    ]
+   ]
+  },
+  "02": {
+   "skip": 3,
+   "title": "Por que o dólar bateu R$ 5,77?",
+   "sub": "Entenda o que aconteceu com a moeda americana",
+   "drop": [
+    "Botão:"
+   ]
+  },
+  "03": {
+   "skip": 3,
+   "title": "Huang voltou e a Nvidia ligou o turbo",
+   "sub": "Nvidia disparou mais de 30% com o retorno do CEO",
+   "fixes": [
+    [
+     "<p>. Com alguns motoristas",
+     "<p>Com alguns motoristas"
+    ]
+   ]
+  },
+  "04": {
+   "skip": 3,
+   "title": "O cobertor curto da Petrobras",
+   "sub": "Mais investimentos, menos dividendos? Eis o dilema."
+  },
+  "05": {
+   "skip": 3,
+   "title": "Trump pode abater a Embraer em pleno voo",
+   "sub": "As ações da fabricante chegaram a cair 9,6% após a proposta americana de taxar aeronaves brasileiras"
+  },
+  "06": {
+   "skip": 3,
+   "title": "Brasília dá o sinal que o mercado buscava",
+   "sub": "Chegada do executivo à Fazenda pode colocar a economia em outro ritmo"
+  },
+  "07": {
+   "skip": 2,
+   "title": "O Natal de 2026 está ameaçado...",
+   "sub": "Fraco desempenho da Black Friday deixa uma interrogação sobre as compras de Natal",
+   "fixes": [
+    [
+     "ansiosas. . Mas",
+     "ansiosas. Mas"
+    ],
+    [
+     "elevadose muitas",
+     "elevados e muitas"
+    ],
+    [
+     "administrarm o",
+     "administrar o"
+    ]
+   ]
+  },
+  "08": {
+   "skip": 3,
+   "title": "Trabuco: o historiador que pensavam ser filósofo",
+   "sub": "O primeiro discurso do futuro ministro da Fazenda, a polêmica do diploma e a reação do mercado",
+   "drop": [
+    "ASSUNTO II"
+   ]
+  }
+ }
+}
