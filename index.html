@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Protótipos das newsletters</title>
+<style>
+@font-face{font-family:"Aeonik";src:url("assets/fonts/aeonik-400.otf") format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Aeonik";src:url("assets/fonts/aeonik-500.otf") format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"Aeonik";src:url("assets/fonts/aeonik-700.otf") format("opentype");font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;font-family:Aeonik,system-ui,-apple-system,"Segoe UI",sans-serif;color:#141414;background:#F5F5F4}
+main{max-width:960px;margin:0 auto;padding:72px 24px 96px}
+h1{font-size:40px;font-weight:500;letter-spacing:-.02em;margin:0 0 8px}
+.lead{font-size:18px;color:#585858;margin:0 0 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:#fff;border:1px solid #E2E2E0;border-radius:8px;padding:32px;display:flex;flex-direction:column;gap:16px}
+.card .logo{font-size:28px;letter-spacing:-.02em;text-decoration:none}
+.card p{margin:0;color:#585858;line-height:1.5}
+.card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border-top:1px solid #EAEAEA}
+.card li a{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #EAEAEA;color:#313131;text-decoration:none;font-weight:500}
+.card li a:hover{color:var(--c)}
+.eqi{--c:#004031}.eqi .logo{color:#004031}
+.cp{--c:#0B2D5E}.cp .logo{color:#0B2D5E}
+footer{margin-top:48px;font-size:14px;color:#8A8A8A}
+</style>
+</head>
+<body>
+<main>
+<h1>Protótipos das newsletters</h1>
+<p class="lead">Telas navegáveis dos sites das newsletters. Conteúdo fictício, em desenvolvimento.</p>
+<div class="grid">
+<section class="card eqi">
+<a class="logo" href="euqueroinvestir/index.html"><span style="font-weight:400">EuQuero</span><span style="font-weight:700">Investir</span></a>
+<p>Mercados, economia, negócios e dólar.</p>
+<ul>
+<li><a href="euqueroinvestir/index.html">Home <span>→</span></a></li>
+<li><a href="euqueroinvestir/edicao.html">Página da edição <span>→</span></a></li>
+<li><a href="euqueroinvestir/arquivo.html">Arquivo de edições <span>→</span></a></li>
+<li><a href="euqueroinvestir/assinar.html">Landing de captação <span>→</span></a></li>
+<li><a href="euqueroinvestir/confirmacao.html">Confirmação de inscrição <span>→</span></a></li>
+</ul>
+</section>
+<section class="card cp">
+<a class="logo" href="capitalpolitico/index.html" style="font-weight:700">Capital Político</a>
+<p>Política.</p>
+<ul>
+<li><a href="capitalpolitico/index.html">Home <span>→</span></a></li>
+<li><a href="capitalpolitico/edicao.html">Página da edição <span>→</span></a></li>
+<li><a href="capitalpolitico/arquivo.html">Arquivo de edições <span>→</span></a></li>
+<li><a href="capitalpolitico/assinar.html">Landing de captação <span>→</span></a></li>
+<li><a href="capitalpolitico/confirmacao.html">Confirmação de inscrição <span>→</span></a></li>
+</ul>
+</section>
+</div>
+<footer>Protótipo interno. Não indexado por buscadores.</footer>
+</main>
+</body>
+</html>
