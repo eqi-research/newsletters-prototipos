@@ -19,7 +19,8 @@
      "Além desta discussão sobre a Petrobras, Antes disso, temos",
      "Mas, antes de chegarmos à Petrobras, temos"
     ]
-   ]
+   ],
+   "tag": "Dividendos"
   },
   "02": {
    "skip": 3,
@@ -27,7 +28,8 @@
    "sub": "Entenda o que aconteceu com a moeda americana",
    "drop": [
     "Botão:"
-   ]
+   ],
+   "tag": "Dólar"
   },
   "03": {
    "skip": 3,
@@ -38,22 +40,26 @@
      "<p>. Com alguns motoristas",
      "<p>Com alguns motoristas"
     ]
-   ]
+   ],
+   "tag": "Ações"
   },
   "04": {
    "skip": 3,
    "title": "O cobertor curto da Petrobras",
-   "sub": "Mais investimentos, menos dividendos? Eis o dilema."
+   "sub": "Mais investimentos, menos dividendos? Eis o dilema.",
+   "tag": "Dividendos"
   },
   "05": {
    "skip": 3,
    "title": "Trump pode abater a Embraer em pleno voo",
-   "sub": "As ações da fabricante chegaram a cair 9,6% após a proposta americana de taxar aeronaves brasileiras"
+   "sub": "As ações da fabricante chegaram a cair 9,6% após a proposta americana de taxar aeronaves brasileiras",
+   "tag": "Ações"
   },
   "06": {
    "skip": 3,
    "title": "Brasília dá o sinal que o mercado buscava",
-   "sub": "Chegada do executivo à Fazenda pode colocar a economia em outro ritmo"
+   "sub": "Chegada do executivo à Fazenda pode colocar a economia em outro ritmo",
+   "tag": "Economia"
   },
   "07": {
    "skip": 2,
@@ -72,7 +78,8 @@
      "administrarm o",
      "administrar o"
     ]
-   ]
+   ],
+   "tag": "Consumo"
   },
   "08": {
    "skip": 3,
@@ -80,7 +87,8 @@
    "sub": "O primeiro discurso do futuro ministro da Fazenda, a polêmica do diploma e a reação do mercado",
    "drop": [
     "ASSUNTO II"
-   ]
+   ],
+   "tag": "Economia"
   }
  }
 }
